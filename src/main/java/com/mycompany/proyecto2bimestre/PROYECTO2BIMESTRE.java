@@ -11,6 +11,6 @@ package com.mycompany.proyecto2bimestre;
 public class PROYECTO2BIMESTRE {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("BIENVENIDO AL CINE ");
     }
 }
