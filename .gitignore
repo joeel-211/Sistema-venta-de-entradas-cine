@@ -1,0 +1,21 @@
+
+# Compilación y dependencias (Maven)
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Metadatos y caché de NetBeans
+nbproject/private/
+build/
+dist/
+*/build/
+*/dist/
+.nb-gradle/
+
+# Entorno y sistema operativo
+.DS_Store
+Thumbs.db
+.env
+*.log
